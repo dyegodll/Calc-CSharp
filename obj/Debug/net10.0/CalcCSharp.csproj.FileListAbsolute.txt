@@ -1,0 +1,14 @@
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\bin\Debug\net10.0\CalcCSharp.exe
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\bin\Debug\net10.0\CalcCSharp.deps.json
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\bin\Debug\net10.0\CalcCSharp.runtimeconfig.json
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\bin\Debug\net10.0\CalcCSharp.dll
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\bin\Debug\net10.0\CalcCSharp.pdb
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\obj\Debug\net10.0\CalcCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\obj\Debug\net10.0\CalcCSharp.AssemblyInfoInputs.cache
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\obj\Debug\net10.0\CalcCSharp.AssemblyInfo.cs
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\obj\Debug\net10.0\CalcCSharp.csproj.CoreCompileInputs.cache
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\obj\Debug\net10.0\CalcCSharp.dll
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\obj\Debug\net10.0\refint\CalcCSharp.dll
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\obj\Debug\net10.0\CalcCSharp.pdb
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\obj\Debug\net10.0\CalcCSharp.genruntimeconfig.cache
+C:\Users\DYEGO.LIMA\source\vs_repo\CalcCSharp\obj\Debug\net10.0\ref\CalcCSharp.dll
