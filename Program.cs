@@ -17,6 +17,7 @@ while (true)
     Console.WriteLine("6 - Seno");
     Console.WriteLine("7 - Cosseno");
     Console.WriteLine("8 - Tangente");
+    Console.WriteLine("9 - Raiz Quadrada");
     Console.WriteLine("0 - Sair");
 
     Console.Write("\nEscolha: ");
@@ -34,6 +35,7 @@ while (true)
         case "6": calc.Seno(); break;
         case "7": calc.Cosseno(); break;
         case "8": calc.Tangente(); break;
+        case "9": calc.RaizQuadrada(); break;
         case "0": return;
         default: Console.WriteLine("Opção inválida\n"); break;
     }
